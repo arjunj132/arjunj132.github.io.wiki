@@ -1,3 +1,3 @@
-### Version 2
+# Version 2
 
 Version 2 includes a "Jump to section" so you can easily go to sections without scrolling. It also fixes some grammar mistakes. The new version clears out some CSS rules that we don't need. It gives the sections ID's in the HTML so we can let you jump to a section. The version changes the title from _Project: Travel webpage_ to _About Hawaii_. It also adds some headers from paragraphs.
