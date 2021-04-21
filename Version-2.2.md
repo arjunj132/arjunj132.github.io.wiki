@@ -1,0 +1,2 @@
+# Version 2.2
+[Version 2.2](arjunj132.github.io) changes the font from the default "serif" font to the default "cursive" font. It breaks the 2 scene images into different lines. The version also lets the sidebar to be "fixed", or if scrolled down, it will still show the sidebar.
